@@ -10,6 +10,7 @@
 // @match        https://read.amazon.com/*?asin=*
 // @match        https://lire.amazon.fr/*?asin=*
 // @match        https://leer.amazon.es/*?asin=*
+// @match        https://ler.amazon.com.br/?asin=*
 // @grant        GM_registerMenuCommand
 // @grant        GM_notification
 // @require      https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js
